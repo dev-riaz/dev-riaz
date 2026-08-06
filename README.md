@@ -57,14 +57,6 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 
 ---
 
-# 🏆 GitHub Trophy
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dev-riaz&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
-</p>
-
----
-
 # 📈 Contribution Graph
 
 <p align="center">
@@ -78,20 +70,12 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 ### 🍽️ Recipe Sharing Platform
 > A full-stack recipe sharing platform with authentication, CRUD operations, image upload, likes, and comments.
 
-🔗 **Live:** YOUR_RECIPE_LIVE_LINK
-
-💻 **Code:** YOUR_RECIPE_GITHUB_LINK
-
----
-
-### 🛒 E-Commerce Website
-> Responsive MERN Stack e-commerce application with authentication, cart, payment integration, and admin dashboard.
-
 🔗 **Live:** [YOUR_ECOMMERCE_LIVE_LINK](https://assignment10-client-site.vercel.app/)
 
 💻 **Code:** [YOUR_ECOMMERCE_GITHUB_LINK](https://github.com/dev-riaz/Assignment10-client-site)
 
 ---
+
 
 ### 👨‍💼 Personal Portfolio
 > Modern developer portfolio built with Next.js, Framer Motion, and Tailwind CSS.
@@ -102,14 +86,12 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 
 ---
 
-### 📋 Task Management App
+### 📋 Docpoent App
 > Full CRUD task management application with authentication and responsive UI.
+> 
+🔗 **Live:** [YOUR_DOCPOENT_LIVE_LINK](https://assignment-9-client-site-kappa.vercel.app/)
 
----
-
-### 🌦️ Weather App
-> Weather forecast application using OpenWeather API.
-
+💻 **Code:** [YOUR_DOCPOENT_GITHUB_LINK](https://github.com/dev-riaz/Assignment-9-clientSite)
 ---
 
 ### 💬 Chat Application
