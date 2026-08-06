@@ -70,9 +70,9 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 ### 🍽️ Recipe Sharing Platform
 > A full-stack recipe sharing platform with authentication, CRUD operations, image upload, likes, and comments.
 
-🔗 **Live:** [YOUR_ECOMMERCE_LIVE_LINK](https://assignment10-client-site.vercel.app/)
+🔗 **Live:** [MY_RECIPE_LIVE_LINK](https://assignment10-client-site.vercel.app/)
 
-💻 **Code:** [YOUR_ECOMMERCE_GITHUB_LINK](https://github.com/dev-riaz/Assignment10-client-site)
+💻 **Code:** [MY_RECIPE_GITHUB_LINK](https://github.com/dev-riaz/Assignment10-client-site)
 
 ---
 
@@ -80,7 +80,7 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 ### 👨‍💼 Personal Portfolio
 > Modern developer portfolio built with Next.js, Framer Motion, and Tailwind CSS.
 
-🔗 **Live:** [YOUR_PORTFOLIO_URL](https://my-portfolio-sigma-olive-jdp3clhl52.vercel.app/)
+🔗 **Live:** [MY_PORTFOLIO_URL](https://my-portfolio-sigma-olive-jdp3clhl52.vercel.app/)
 
 💻 **Code:** [https://github.com/dev-riaz](https://github.com/dev-riaz/my-portfolio)
 
@@ -89,9 +89,9 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 ### 📋 Docpoent App
 > Full CRUD task management application with authentication and responsive UI.
 > 
-🔗 **Live:** [YOUR_DOCPOENT_LIVE_LINK](https://assignment-9-client-site-kappa.vercel.app/)
+🔗 **Live:** [My_DOCPOENT_LIVE_LINK](https://assignment-9-client-site-kappa.vercel.app/)
 
-💻 **Code:** [YOUR_DOCPOENT_GITHUB_LINK](https://github.com/dev-riaz/Assignment-9-clientSite)
+💻 **Code:** [My_DOCPOENT_GITHUB_LINK](https://github.com/dev-riaz/Assignment-9-clientSite)
 ---
 
 ### 💬 Chat Application
@@ -125,7 +125,7 @@ Building modern, scalable, and user-friendly web applications using React, Next.
 
 💼 **LinkedIn:** https://www.linkedin.com/in/riaz-mahamud-dev/
 
-🌍 **Portfolio:** [YOUR_PORTFOLIO_URL](https://my-portfolio-sigma-olive-jdp3clhl52.vercel.app/)
+🌍 **Portfolio:** [My_PORTFOLIO_URL](https://my-portfolio-sigma-olive-jdp3clhl52.vercel.app/)
 
 🐱 **GitHub:** https://github.com/dev-riaz
 
